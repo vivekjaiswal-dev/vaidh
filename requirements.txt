@@ -1,0 +1,14 @@
+streamlit
+numpy
+scipy
+pandas
+scikit-learn
+rank-bm25
+networkx
+pymupdf
+onnxruntime
+tokenizers
+psutil
+python-dateutil
+# only needed to re-run the Colab training scripts (train/), not the app:
+# torch transformers sentence-transformers datasets accelerate onnx onnxscript easyocr

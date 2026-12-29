@@ -1,0 +1,31 @@
+{
+ "before_rank_bm25_loop": {
+  "build_s": 1.585871696472168,
+  "ms_per_query_mean": 44.47626199456863,
+  "ms_per_query_p95": 67.74653999891598,
+  "n_requests": 50,
+  "rss_mb_after_build": 138.821632,
+  "rss_delta_mb": 89.935872,
+  "mrr5_passage_10_cases": 0.4
+ },
+ "after_sparse_matrix": {
+  "build_s": 2.6661672592163086,
+  "ms_per_query_mean": 0.6171680020634085,
+  "ms_per_query_p95": 2.0273999980417976,
+  "n_requests": 50,
+  "rss_mb_after_build": 165.863424,
+  "rss_delta_mb": 79.650816,
+  "mrr5_passage_10_cases": 0.4
+ },
+ "quality": {
+  "identical_top5_chunk_ids_all_10_cases": true,
+  "max_abs_score_diff_top5": 0.0
+ },
+ "cache": {
+  "cold_ms": 3.595599962864071,
+  "warm_ms": 0.39489998016506433,
+  "hit": true,
+  "other_version_hit": false,
+  "other_client_hit": false
+ }
+}

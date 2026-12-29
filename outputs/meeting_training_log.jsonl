@@ -1,0 +1,17 @@
+{"event": "start", "base": "distilroberta-base", "device": "cuda", "n_train": 3893, "n_dev": 316, "n_public_eval": 337, "lr": 3e-05, "batch": 16, "max_epoch": 8, "context": {"prev": 3, "next": 2}, "labels": {"0": "OTHER", "1": "FACT", "2": "LEGAL_REFERENCE", "3": "LEGAL_INTERPRETATION", "4": "DOCUMENT_STATUS", "5": "ACTION_ITEM", "6": "DECISION", "7": "RECOMMENDATION", "8": "OPEN_QUESTION", "9": "RISK", "10": "SCHEDULED_EVENT", "11": "DEADLINE"}, "t": "16:40:34"}
+{"event": "initial_dev", "macro_f1": 0.02594685080560787, "accuracy": 0.1360759493670886, "t": "16:40:36"}
+{"event": "epoch", "epoch": 1, "train_loss": 1.5105100185743126, "dev_macro_f1": 0.8399548128501512, "dev_accuracy": 0.8417721518987342, "seconds": 54.7, "t": "16:41:31"}
+{"event": "epoch", "epoch": 2, "train_loss": 0.04742647959156244, "dev_macro_f1": 0.8404678636450514, "dev_accuracy": 0.8417721518987342, "seconds": 53.8, "t": "16:42:26"}
+{"event": "epoch", "epoch": 3, "train_loss": 0.007125673085537727, "dev_macro_f1": 0.8387194914921459, "dev_accuracy": 0.8386075949367089, "seconds": 53.9, "t": "16:43:20"}
+{"event": "epoch", "epoch": 4, "train_loss": 0.003691539188004617, "dev_macro_f1": 0.8439613376039693, "dev_accuracy": 0.8481012658227848, "seconds": 54.3, "t": "16:44:14"}
+{"event": "epoch", "epoch": 5, "train_loss": 0.0026969443190308904, "dev_macro_f1": 0.8434579365037086, "dev_accuracy": 0.8449367088607594, "seconds": 54.1, "t": "16:45:09"}
+{"event": "epoch", "epoch": 6, "train_loss": 0.0022873631102126738, "dev_macro_f1": 0.8424250025041139, "dev_accuracy": 0.8449367088607594, "seconds": 54.1, "t": "16:46:03"}
+{"event": "epoch", "epoch": 7, "train_loss": 0.0011078371290062959, "dev_macro_f1": 0.8462924512091375, "dev_accuracy": 0.8512658227848101, "seconds": 54.0, "t": "16:46:57"}
+{"event": "epoch", "epoch": 8, "train_loss": 0.0009214693635908828, "dev_macro_f1": 0.8508952525291661, "dev_accuracy": 0.8544303797468354, "seconds": 54.1, "t": "16:47:51"}
+{"event": "selected", "epoch": 8, "dev_macro_f1": 0.8508952525291661, "rule": "best dev macro-F1; public_eval not used", "t": "16:47:51"}
+{"event": "report", "tag": "initial_dev", "macro_f1": 0.02594685080560787, "accuracy": 0.1360759493670886, "n": 316, "t": "16:47:53"}
+{"event": "report", "tag": "finetuned_dev", "macro_f1": 0.8508952525291661, "accuracy": 0.8544303797468354, "n": 316, "t": "16:47:54"}
+{"event": "report", "tag": "initial_public_eval", "macro_f1": 0.024111675126903556, "accuracy": 0.16913946587537093, "n": 337, "t": "16:47:56"}
+{"event": "report", "tag": "finetuned_public_eval", "macro_f1": 0.8312463999716213, "accuracy": 0.8249258160237388, "n": 337, "t": "16:47:57"}
+{"event": "exported", "which": "finetuned", "onnx_vs_torch_max_abs_diff": 4.291534423828125e-06, "t": "16:48:03"}
+{"event": "exported", "which": "initial", "onnx_vs_torch_max_abs_diff": 1.043081283569336e-07, "t": "16:48:09"}
