@@ -44,11 +44,14 @@ def sign_in(email):
 def sign_in_screen():
     left, right = st.columns([11, 9], gap="large")
     with left:
-        ui.html(ui.brand() + '<div class="signin-title">Every fact in your case,<br>traced to its source.</div>'
-                '<div class="signin-sub">A workspace where lawyers research and review, and clients follow their own matter.</div>'
-                '<div class="point"><i></i>Search case law and open the exact passage behind each answer</div>'
-                '<div class="point"><i></i>Compare documents and see where the accounts disagree</div>'
-                '<div class="point"><i></i>Turn meeting transcripts into actions and decisions</div>')
+        points = "".join(f'<div class="point">{ui.icon(i)} {s}</div>' for i, s in (
+            ("manage_search", "Search case law and open the exact passage behind each answer"),
+            ("compare", "Compare documents and see where the accounts disagree"),
+            ("task_alt", "Turn meeting transcripts into actions and decisions")))
+        ui.html('<div class="showcase">' + ui.brand() + '<div class="signin-title">Every fact in your case,<br>traced to its source.</div>'
+                '<div class="signin-sub">A workspace where lawyers research and review, and clients follow their own matter.</div>' + points +
+                '<div class="preview"><b>Payment status</b> ' + ui.pill("disputed", "red") +
+                '<div class="quote">Each side says something different. Open either sentence to see it on the page.</div></div></div>')
     with right:
         with st.container(border=True):
             st.subheader("Sign in")
@@ -126,7 +129,7 @@ for name, icon in PAGES[role]:
                       type="primary" if st.session_state["page"] == name else "tertiary",
                       on_click=lambda n=name: st.session_state.update(page=n))
 page = st.session_state["page"]
-st.sidebar.markdown(f'<div class="who"><b>{escape(user["name"])}</b>{escape(st.session_state["user"])}</div>', unsafe_allow_html=True)
+st.sidebar.markdown(f'<div class="who"><div class="avatar">{ui.initials(user["name"])}</div><div><b>{escape(user["name"])}</b>{escape(st.session_state["user"])}</div></div>', unsafe_allow_html=True)
 st.sidebar.button("Sign out", icon=":material/logout:", type="tertiary", on_click=st.session_state.clear)
 crumb = f"{CLIENTS[matter]}  /  {page}"
 
@@ -171,8 +174,9 @@ def comparison_table(C):
 
 def action_cards(mins):
     for x in mins["actions"]:
-        ui.card(f'{escape(x["text"])}<br>' + ui.pill("Owner: " + x["assignee"], "blue") + ui.pill("Due: " + x["deadline"])
-                + ui.pill(x["status"], "green"))
+        who = "?" if x["assignee"] == "not stated" else ui.initials(x["assignee"])
+        ui.card(f'<div class="task"><div class="avatar">{escape(who)}</div><div>{escape(x["text"])}<br>' + ui.pill("Owner: " + x["assignee"], "blue")
+                + ui.pill("Due: " + x["deadline"]) + ui.pill(x["status"], "green") + "</div></div>")
     if not mins["actions"]:
         st.caption("No actions recorded.")
 
@@ -185,25 +189,48 @@ def decision_cards(mins):
 
 
 # ------------------------------------------------------------------ pages
+def amount_of(side):
+    v = side.get("value") if side else None
+    if isinstance(v, dict):
+        v = v.get("value")
+    return v if isinstance(v, (int, float)) else None
+
+
 def overview():
-    ui.header(crumb, f"Welcome, {user['name']}" if role == "client" else f"{CLIENTS[matter]} matter",
-              "Where your matter stands." if role == "client" else "What needs attention on this matter.")
     C = comparison()
     minutes = meeting_minutes()
+    ndocs = len({r["document_id"] for r in matter_documents()})
     tasks = sum(m["summary"]["open_tasks"] for _, m, _ in minutes)
     disputed = sum(bool(r["flag"]) for r in C["rows"]) if C else 0
-    ui.stats([("Documents on file", len({r["document_id"] for r in matter_documents()}), "private to this matter"),
-              ("Points in dispute", disputed, "between the two accounts"),
-              ("Open actions", tasks, "from meetings"),
-              ("Law library", cov["corpus"]["records"], "public records")])
+    ui.banner(f"Welcome, {user['name']}" if role == "client" else f"{CLIENTS[matter]} matter",
+              "Here is where your matter stands." if role == "client" else "What needs attention today.",
+              [("folder", f"{ndocs} documents"), ("flag", f"{disputed} points in dispute"), ("lock", "Private to this matter")])
+    ui.stats([("Documents on file", ndocs, "private to this matter", "description", "blue"),
+              ("Points in dispute", disputed, "between the two accounts", "gavel", "red"),
+              ("Open actions", tasks, "from meetings", "task_alt", "amber"),
+              ("Law library", cov["corpus"]["records"], "public records", "menu_book", "violet")])
+    left, right = st.columns(2, gap="medium")
+    with left:
+        money = []
+        for r in (C["rows"] if C else []):
+            a, b = amount_of(r["left"]), amount_of(r["right"])
+            if a is not None and b is not None:
+                money = [(f"{C['left_party'].title()} says received", a, f"INR {a:,.0f}", "#D9505C"),
+                         (f"{C['right_party'].title()} says paid", b, f"INR {b:,.0f}", "#3563E9")]
+        if money:
+            ui.bars("The payment, as each side puts it", money)
+        else:
+            ui.html('<div class="panel"><div class="h">Payment picture</div><span class="quote">No two accounts to compare for this matter.</span></div>')
+    with right:
+        dated = [(x["deadline"].removeprefix("by ").strip(), x["text"][:80] + ("..." if len(x["text"]) > 80 else ""))
+                 for _, m, _ in minutes for x in m["actions"] if x["deadline"] != "not stated"]
+        ui.timeline("Upcoming dates", dated[:4])
     if C:
         st.subheader("Where the accounts differ")
         comparison_table(C)
     if minutes:
         st.subheader("Next actions")
-        action_cards({"actions": minutes[0][1]["actions"][:5]})
-    if not C and not minutes:
-        st.info("Nothing to review yet. Your documents are listed on the documents page.")
+        action_cards({"actions": minutes[0][1]["actions"][:4]})
 
 
 def documents():
@@ -332,8 +359,8 @@ def meetings():
         st.info("There are no meeting transcripts for this matter.")
     for m, mins, spans in found:
         S = mins["summary"]
-        ui.stats([("Open actions", S["open_tasks"], ""), ("Without an owner", S["tasks_without_assignee"], ""),
-                  ("Without a date", S["tasks_without_deadline"], ""), ("Proposals not agreed", S["proposals_not_committed"], "")])
+        ui.stats([("Open actions", S["open_tasks"], "", "task_alt", "blue"), ("Without an owner", S["tasks_without_assignee"], "", "person_off", "amber"),
+                  ("Without a date", S["tasks_without_deadline"], "", "event_busy", "red"), ("Proposals not agreed", S["proposals_not_committed"], "", "forum", "violet")])
         left, right = st.columns(2, gap="large")
         with left:
             st.subheader("Actions")
