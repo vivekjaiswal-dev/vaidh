@@ -68,3 +68,6 @@ Python 3.11. The models download from this repo's [Releases](../../releases) on 
 Streamlit, onnxruntime, rank-bm25, PyMuPDF, networkx, PyTorch and Transformers (training), EasyOCR (training). Base models: `bge-small-en-v1.5`, `ms-marco-MiniLM-L-6-v2`, `distilroberta-base`.
 
 *Sample data is synthetic or public. This is not legal advice.*
+
+## Author
+Vivek Jaiswal: [Portfolio](https://vivekjaiswal.vercel.app) · [GitHub](https://github.com/vivekkash2125-star) · [LinkedIn](https://www.linkedin.com/in/vivek-jaiswal-86060b2bb/)
