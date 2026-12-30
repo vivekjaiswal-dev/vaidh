@@ -1,0 +1,10 @@
+{
+ "pad_id": 0,
+ "pad_token": "[PAD]",
+ "exported_at": "2026-12-21 16:39:52",
+ "onnx_sha256": "18598c232460d7dafc93ef9905908ca3db80577aa38575f21bb1c5b6a195d506",
+ "model": "BAAI/bge-small-en-v1.5",
+ "records": 244,
+ "words": 1000000,
+ "passages": 7900
+}

@@ -1,0 +1,184 @@
+{
+ "initial": {
+  "macro_f1": 0.04133688483003551,
+  "accuracy": 0.1632047477744807,
+  "n": 337,
+  "per_class": {
+   "OTHER": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 34,
+    "predicted": 0
+   },
+   "FACT": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 41,
+    "predicted": 0
+   },
+   "LEGAL_REFERENCE": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 16,
+    "predicted": 0
+   },
+   "LEGAL_INTERPRETATION": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 13,
+    "predicted": 4
+   },
+   "DOCUMENT_STATUS": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 16,
+    "predicted": 0
+   },
+   "ACTION_ITEM": {
+    "precision": 0.16938110749185667,
+    "recall": 0.896551724137931,
+    "f1": 0.284931506849315,
+    "support": 58,
+    "predicted": 307
+   },
+   "DECISION": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 37,
+    "predicted": 0
+   },
+   "RECOMMENDATION": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 45,
+    "predicted": 0
+   },
+   "OPEN_QUESTION": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 24,
+    "predicted": 0
+   },
+   "RISK": {
+    "precision": 0.09090909090909091,
+    "recall": 0.14285714285714285,
+    "f1": 0.1111111111111111,
+    "support": 14,
+    "predicted": 22
+   },
+   "SCHEDULED_EVENT": {
+    "precision": 0.25,
+    "recall": 0.0625,
+    "f1": 0.1,
+    "support": 16,
+    "predicted": 4
+   },
+   "DEADLINE": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 23,
+    "predicted": 0
+   }
+  }
+ },
+ "finetuned": {
+  "macro_f1": 0.8271788466525137,
+  "accuracy": 0.8219584569732937,
+  "n": 337,
+  "per_class": {
+   "OTHER": {
+    "precision": 0.56,
+    "recall": 0.8235294117647058,
+    "f1": 0.6666666666666666,
+    "support": 34,
+    "predicted": 50
+   },
+   "FACT": {
+    "precision": 0.631578947368421,
+    "recall": 0.5853658536585366,
+    "f1": 0.6075949367088608,
+    "support": 41,
+    "predicted": 38
+   },
+   "LEGAL_REFERENCE": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 16,
+    "predicted": 16
+   },
+   "LEGAL_INTERPRETATION": {
+    "precision": 0.8666666666666667,
+    "recall": 1.0,
+    "f1": 0.9285714285714286,
+    "support": 13,
+    "predicted": 15
+   },
+   "DOCUMENT_STATUS": {
+    "precision": 0.5,
+    "recall": 0.3125,
+    "f1": 0.38461538461538464,
+    "support": 16,
+    "predicted": 10
+   },
+   "ACTION_ITEM": {
+    "precision": 0.9642857142857143,
+    "recall": 0.9310344827586207,
+    "f1": 0.9473684210526316,
+    "support": 58,
+    "predicted": 56
+   },
+   "DECISION": {
+    "precision": 0.8333333333333334,
+    "recall": 0.6756756756756757,
+    "f1": 0.746268656716418,
+    "support": 37,
+    "predicted": 30
+   },
+   "RECOMMENDATION": {
+    "precision": 0.9047619047619048,
+    "recall": 0.8444444444444444,
+    "f1": 0.8735632183908046,
+    "support": 45,
+    "predicted": 42
+   },
+   "OPEN_QUESTION": {
+    "precision": 0.9565217391304348,
+    "recall": 0.9166666666666666,
+    "f1": 0.9361702127659574,
+    "support": 24,
+    "predicted": 23
+   },
+   "RISK": {
+    "precision": 0.8666666666666667,
+    "recall": 0.9285714285714286,
+    "f1": 0.896551724137931,
+    "support": 14,
+    "predicted": 15
+   },
+   "SCHEDULED_EVENT": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 16,
+    "predicted": 16
+   },
+   "DEADLINE": {
+    "precision": 0.8846153846153846,
+    "recall": 1.0,
+    "f1": 0.9387755102040816,
+    "support": 23,
+    "predicted": 26
+   }
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "pad_id": 0,
+ "pad_token": "[PAD]",
+ "exported_at": "2026-12-21 16:40:22",
+ "onnx_sha256": "9089744119e5fa814f5b731d2be070324990170ca93faaa84c0c2fe7f90ae0cc",
+ "config": "with_hard_negatives",
+ "epochs": 1,
+ "n_rows": 78,
+ "base": "cross-encoder/ms-marco-MiniLM-L-6-v2"
+}

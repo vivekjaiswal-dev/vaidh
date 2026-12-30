@@ -1,0 +1,9 @@
+{
+ "pad_id": 1,
+ "pad_token": "<pad>",
+ "exported_at": "2026-12-21 16:48:07",
+ "onnx_sha256": "c26dba1a606320b9c9dbb9a9bea2f69ead63c9865e9cb4ce744e2f2e12b30ff3",
+ "which": "initial",
+ "base": "distilroberta-base",
+ "selected_epoch": 0
+}

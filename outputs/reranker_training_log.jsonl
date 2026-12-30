@@ -1,0 +1,35 @@
+{"event": "start", "base": "cross-encoder/ms-marco-MiniLM-L-6-v2", "device": "cuda", "n_train": 51, "n_val": 27, "val_questions": ["V01", "V02", "V03", "V04", "V05"], "lr": 2e-05, "batch": 8, "seeds": [0, 1, 2], "max_epoch": 5, "t": "16:40:02"}
+{"event": "val", "config": "zero_shot_base", "epoch": 0, "mrr5": 1.0, "recall5": 1.0, "t": "16:40:02"}
+{"event": "val", "config": "with_hard_negatives", "seed": 0, "epoch": 1, "train_loss": 0.8059778359590792, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 51, "t": "16:40:04"}
+{"event": "val", "config": "with_hard_negatives", "seed": 0, "epoch": 2, "train_loss": 0.45938476624295993, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 51, "t": "16:40:04"}
+{"event": "val", "config": "with_hard_negatives", "seed": 0, "epoch": 3, "train_loss": 0.35101365747258945, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 51, "t": "16:40:05"}
+{"event": "val", "config": "with_hard_negatives", "seed": 0, "epoch": 4, "train_loss": 0.3269407258679469, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 51, "t": "16:40:05"}
+{"event": "val", "config": "with_hard_negatives", "seed": 0, "epoch": 5, "train_loss": 0.22712265371399767, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 51, "t": "16:40:06"}
+{"event": "val", "config": "with_hard_negatives", "seed": 1, "epoch": 1, "train_loss": 0.7794800891595728, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 51, "t": "16:40:07"}
+{"event": "val", "config": "with_hard_negatives", "seed": 1, "epoch": 2, "train_loss": 0.6038447749965331, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 51, "t": "16:40:07"}
+{"event": "val", "config": "with_hard_negatives", "seed": 1, "epoch": 3, "train_loss": 0.42521960313851925, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 51, "t": "16:40:08"}
+{"event": "val", "config": "with_hard_negatives", "seed": 1, "epoch": 4, "train_loss": 0.29250900849115613, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 51, "t": "16:40:08"}
+{"event": "val", "config": "with_hard_negatives", "seed": 1, "epoch": 5, "train_loss": 0.2803693068962471, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 51, "t": "16:40:09"}
+{"event": "val", "config": "with_hard_negatives", "seed": 2, "epoch": 1, "train_loss": 0.7448357479902459, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 51, "t": "16:40:10"}
+{"event": "val", "config": "with_hard_negatives", "seed": 2, "epoch": 2, "train_loss": 0.5920859321075327, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 51, "t": "16:40:10"}
+{"event": "val", "config": "with_hard_negatives", "seed": 2, "epoch": 3, "train_loss": 0.4239219081606351, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 51, "t": "16:40:11"}
+{"event": "val", "config": "with_hard_negatives", "seed": 2, "epoch": 4, "train_loss": 0.39104902718727497, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 51, "t": "16:40:11"}
+{"event": "val", "config": "with_hard_negatives", "seed": 2, "epoch": 5, "train_loss": 0.22793282977506227, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 51, "t": "16:40:12"}
+{"event": "val", "config": "without_hard_negatives", "seed": 0, "epoch": 1, "train_loss": 0.3539499631151557, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 32, "t": "16:40:12"}
+{"event": "val", "config": "without_hard_negatives", "seed": 0, "epoch": 2, "train_loss": 0.17612280341563746, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 32, "t": "16:40:13"}
+{"event": "val", "config": "without_hard_negatives", "seed": 0, "epoch": 3, "train_loss": 0.12891823283280246, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 32, "t": "16:40:13"}
+{"event": "val", "config": "without_hard_negatives", "seed": 0, "epoch": 4, "train_loss": 0.06987324502551928, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 32, "t": "16:40:13"}
+{"event": "val", "config": "without_hard_negatives", "seed": 0, "epoch": 5, "train_loss": 0.08107183233369142, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 32, "t": "16:40:14"}
+{"event": "val", "config": "without_hard_negatives", "seed": 1, "epoch": 1, "train_loss": 0.3735590644646436, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 32, "t": "16:40:14"}
+{"event": "val", "config": "without_hard_negatives", "seed": 1, "epoch": 2, "train_loss": 0.17476064711809158, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 32, "t": "16:40:15"}
+{"event": "val", "config": "without_hard_negatives", "seed": 1, "epoch": 3, "train_loss": 0.04968335840385407, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 32, "t": "16:40:15"}
+{"event": "val", "config": "without_hard_negatives", "seed": 1, "epoch": 4, "train_loss": 0.03793999785557389, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 32, "t": "16:40:15"}
+{"event": "val", "config": "without_hard_negatives", "seed": 1, "epoch": 5, "train_loss": 0.013465522031765431, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 32, "t": "16:40:16"}
+{"event": "val", "config": "without_hard_negatives", "seed": 2, "epoch": 1, "train_loss": 0.4144204710610211, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 32, "t": "16:40:16"}
+{"event": "val", "config": "without_hard_negatives", "seed": 2, "epoch": 2, "train_loss": 0.17591616313438863, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 32, "t": "16:40:17"}
+{"event": "val", "config": "without_hard_negatives", "seed": 2, "epoch": 3, "train_loss": 0.06681607972132042, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 32, "t": "16:40:17"}
+{"event": "val", "config": "without_hard_negatives", "seed": 2, "epoch": 4, "train_loss": 0.044375038938596845, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 32, "t": "16:40:17"}
+{"event": "val", "config": "without_hard_negatives", "seed": 2, "epoch": 5, "train_loss": 0.05723297080839984, "mrr5": 1.0, "recall5": 1.0, "n_train_rows": 32, "t": "16:40:18"}
+{"event": "selection", "zero_shot": {"mrr5": 1.0, "recall5": 1.0}, "grid": {"with_hard_negatives": {"1": [1.0, 1.0], "2": [1.0, 1.0], "3": [1.0, 1.0], "4": [1.0, 1.0], "5": [1.0, 1.0]}, "without_hard_negatives": {"1": [1.0, 1.0], "2": [1.0, 1.0], "3": [1.0, 1.0], "4": [1.0, 1.0], "5": [1.0, 1.0]}}, "best": {"with_hard_negatives": {"epochs": 1, "val_mrr5": 1.0, "val_recall5": 1.0}, "without_hard_negatives": {"epochs": 1, "val_mrr5": 1.0, "val_recall5": 1.0}}, "preferred": "with_hard_negatives", "rule": "highest mean validation MRR@5 over 3 seeds; tie -> fewer epochs / with_hard_negatives", "t": "16:40:18"}
+{"event": "frozen", "config": "with_hard_negatives", "onnx_sha256": "9089744119e5fa814f5b731d2be070324990170ca93faaa84c0c2fe7f90ae0cc", "epochs": 1, "rows": 78, "onnx_vs_torch_max_abs_diff": 2.86102294921875e-06, "t": "16:40:23"}
+{"event": "frozen", "config": "without_hard_negatives", "onnx_sha256": "209d0adb67e865fe2354f64f5c4ba863fba81adb4d8a4fa35970e556e716f854", "epochs": 1, "rows": 48, "onnx_vs_torch_max_abs_diff": 2.86102294921875e-06, "t": "16:40:26"}
