@@ -4,7 +4,7 @@ import urllib.request
 
 from .paths import ROOT
 
-BASE = "https://github.com/vivekkash2125-star/vaidh/releases/download/models-v1/"
+BASE = "https://github.com/vivekjaiswal-dev/vaidh/releases/download/models-v1/"
 MODELS = [
     ("artifacts/dense/encoder.onnx", "dense_encoder.onnx", "18598c232460d7dafc93ef9905908ca3db80577aa38575f21bb1c5b6a195d506"),
     ("artifacts/reranker/with_hard_negatives/model.onnx", "reranker_with_hard_negatives.onnx", "9089744119e5fa814f5b731d2be070324990170ca93faaa84c0c2fe7f90ae0cc"),
