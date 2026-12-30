@@ -70,4 +70,4 @@ Streamlit, onnxruntime, rank-bm25, PyMuPDF, networkx, PyTorch and Transformers (
 *Sample data is synthetic or public. This is not legal advice.*
 
 ## Author
-Vivek Jaiswal: [Portfolio](https://vivekjaiswal.vercel.app) · [GitHub](https://github.com/vivekkash2125-star) · [LinkedIn](https://www.linkedin.com/in/vivek-jaiswal-86060b2bb/)
+Vivek Jaiswal: [Portfolio](https://vivekjaiswal.vercel.app) · [GitHub](https://github.com/vivekjaiswal-dev) · [LinkedIn](https://www.linkedin.com/in/vivek-jaiswal-86060b2bb/)
