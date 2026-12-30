@@ -2,9 +2,19 @@
 
 **Live demo: https://vaidh-legal.streamlit.app** (free hosting: if it has gone to sleep, click wake up and give it a minute or two)
 
-Search a legal library, check claims against the documents, and turn a meeting transcript into minutes, with **every result linked back to its source**. Runs on CPU with no paid API and no login.
+Search a legal library, check claims against the documents, and turn a meeting transcript into minutes, with **every result linked back to its source**. Runs on CPU with no paid API.
 
 A personal project: one place to search case law, check what a document really says and keep meeting follow-ups straight.
+
+## Try it
+The demo has two kinds of sign-in. Use the one-click buttons, or these demo accounts:
+
+| Role | Email | Password | Sees |
+|---|---|---|---|
+| Lawyer | `lawyer@vaidh.demo` | `lawyer-demo` | Both matters, research, review, model quality, security checks |
+| Client | `client.a@vaidh.demo` or `client.b@vaidh.demo` | `client-demo` | Only their own documents and meeting notes, plus the law library |
+
+These accounts are public and for demonstration only; this is not production authentication.
 
 ## Features
 - **Documents:** native text extraction with a quality check that falls back to OCR (English and Hindi), rule-based entities with click-to-source, duplicate detection by content, versioned corrections.
